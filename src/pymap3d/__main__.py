@@ -205,8 +205,8 @@ def _emit_result(result: Any, output_mode: str, precision: int | None) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        prog="pymap3d",
-        description="pymap3d CLI - Geographic coordinate conversions",
+        prog="geodesy-kit-eu",
+        description="Geodesy Kit EU CLI - Geographic coordinate conversions",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
     parser.add_argument(
