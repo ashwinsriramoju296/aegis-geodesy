@@ -1,7 +1,9 @@
-# AEGIS-GEO (EU rebrand)
+# geodesy-kit-eu
 
-Fork of a BSD-2-Clause project. Original copyright and LICENSE stay in place. BSD-2-Clause allows a closed hosted service; this fork keeps the notice in code and ships changes publicly here.
+EU rebrand of [geospace-code/pymap3d](https://github.com/geospace-code/pymap3d), pure Python coordinate conversions (ECEF, ENU, ECI, geodetic).
 
-- EU name: AEGIS-GEO
-- Domain: Radar / geodesy coordinate conversion
-- Upgrade: Dockerfile added for the service image
+- Licence: BSD-2-Clause. Upstream licence and notices are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: converts coordinates between earth, local and inertial frames for radar and space work.
+- What changed: README title, intro and badges; this notice. Import path `pymap3d` and public API are unchanged.
+- Buyer use case: EU radar, UAV and earth observation teams need correct, audited frame conversions.
